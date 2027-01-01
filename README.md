@@ -8,7 +8,7 @@ The code needs to be run in browser's console. Go to the [Infinite Craft](https:
 Or better alternative is to open Dev Tools -> Applications -> Local Storage: Create a new variable name "infinite_crafter" and set its value to the code. Afterwards create a bookmarklet in your browser name "Infinite Crafter", and set its URL to:
 
 ```js
-    javascript:(()=>{const code=localStorage.getItem("infinite_crafter");if(!code){alert("No code found under infinite_crafter");return;}try{(0,eval)(code)}catch(e){alert("Execution error: "+e.message)}})();
+javascript:(()=>{const code=localStorage.getItem("infinite_crafter");if(!code){alert("No code found under infinite_crafter");return;}try{(0,eval)(code)}catch(e){alert("Execution error: "+e.message)}})();
 ```
 And save the bookmarklet. Then open the Infinite Craft page and open your Bookmark bar, and execute Infinite Crafter.
 
